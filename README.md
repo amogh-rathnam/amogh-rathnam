@@ -1,29 +1,25 @@
 # Amogh Rathnam
 
-I build tools for problems I run into myself, from reconciling personal finances to composing four live feeds for a TV. These are my projects in the order I’d show them.
+## Statement Insights
 
-## 1. Statement Insights
+I wanted to ask questions about my spending without sending my bank history off my Mac. I built a browser extension to collect account activity, an importer that handles overlapping exports, and a local Gemma harness that queries the SQLite ledger.
 
-A local finance workbench that collects transactions through a browser extension, reconciles them in SQLite, and answers questions with a local model. The public browser demo walks two fictional accounts across seven pages. A Gemma 4 31B run matched all six questions in the sample evaluation. [Live report and model results](https://amogh-rathnam.github.io/statement-insights/) · [Repository](https://github.com/amogh-rathnam/statement-insights)
+The demo asks, “How much did I spend on groceries in February?” It shows the plan Gemma generated and the $498.20 SQLite returned from fictional transactions. [Walk through the example](https://amogh-rathnam.github.io/statement-insights/#model-evaluation) · [Code and build notes](https://github.com/amogh-rathnam/statement-insights)
 
-[![Statement Insights fictional cash-flow report](https://raw.githubusercontent.com/amogh-rathnam/statement-insights/main/docs/sample-report.png)](https://amogh-rathnam.github.io/statement-insights/)
+## TV Multiview
 
-## 2. TV Multiview
+I wanted four live feeds on one TV. The Mac decodes the feeds independently and combines them into a single 1080p stream for a native Fire TV app. The repo includes a test that generates four feeds and checks the actual output. [Code and stream test](https://github.com/amogh-rathnam/tv-multiview)
 
-A Mac decodes four HLS feeds independently and composes one 1080p stream for a native Fire TV receiver. The integration test generates its own feeds and verifies that all four decode and reach the output. [Repository and architecture](https://github.com/amogh-rathnam/tv-multiview)
+## Scrabble Lens
 
-## 3. Scrabble Lens
+Paste in a board screenshot and see the legal moves ranked by score. You can correct misread tiles and check how each word and bonus adds up. Image recognition and scoring both run in the browser. [Try the solver](https://amogh-rathnam.github.io/scrabble-lens/) · [Code](https://github.com/amogh-rathnam/scrabble-lens)
 
-A browser-local OCR and scoring tool that finds legal plays, explains their scores, and lets the user correct detected tiles. An independent placement oracle verifies its trie-based search. [Live solver](https://amogh-rathnam.github.io/scrabble-lens/) · [Repository](https://github.com/amogh-rathnam/scrabble-lens)
+## Other projects
 
-## More projects
-
-| Rank | Project | What it does |
-| --- | --- | --- |
-| 4 | [Japan Trip Planner](https://github.com/amogh-rathnam/japan-trip-planner) | Organizes places by neighborhood and fits stops around a fixed itinerary. |
-| 5 | [Local TV Agent](https://github.com/amogh-rathnam/local-tv-agent) | Connects a local model to paired TVs using MCP tools for remote actions and screenshots. |
-| 6 | [Fire TV Home](https://github.com/amogh-rathnam/firetv-home) | Native, remote-first launcher with customizable app and HDMI shortcuts. |
-| 7 | [Fantasy Draft Assistant](https://github.com/amogh-rathnam/fantasy-draft-assistant) | Roster-aware ranking with explainable recommendations and replay at any recorded pick. |
-| 8 | [Game Log Watcher](https://github.com/amogh-rathnam/game-log-watcher) | Archives log sessions, detects match boundaries, and groups script errors. |
-| 9 | [LTX Video Runner](https://github.com/amogh-rathnam/ltx-video-runner) | Runs reproducible video job batches with manifest-checked resume. |
-| 10 | [ESPN Draft Tracker](https://github.com/amogh-rathnam/espn-draft-tracker) | Read-only draft clock, roster, and best-available view with an offline fixture. |
+- Find nearby stops that fit between fixed appointments on a trip. [Japan Trip Planner](https://github.com/amogh-rathnam/japan-trip-planner)
+- Use a local model to control paired TVs and take screenshots. [Local TV Agent](https://github.com/amogh-rathnam/local-tv-agent)
+- Open apps and switch HDMI inputs from a customizable Fire TV launcher. [Fire TV Home](https://github.com/amogh-rathnam/firetv-home)
+- Replay a Sleeper draft pick by pick and see how roster needs change the rankings. [Fantasy Draft Assistant](https://github.com/amogh-rathnam/fantasy-draft-assistant)
+- Group recurring script errors by game session. [Game Log Watcher](https://github.com/amogh-rathnam/game-log-watcher)
+- Run LTX video renders in batches and resume from verified outputs. [LTX Video Runner](https://github.com/amogh-rathnam/ltx-video-runner)
+- See who’s on the clock and who’s still available in an ESPN fantasy draft. [ESPN Draft Tracker](https://github.com/amogh-rathnam/espn-draft-tracker)
